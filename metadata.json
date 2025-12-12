@@ -1,0 +1,7 @@
+{
+  "name": "7 Bible Reader & AI Study",
+  "description": "A minimalist, aesthetic Bible reader replicating a specific design, integrated with Gemini AI for scripture study and Q&A.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
